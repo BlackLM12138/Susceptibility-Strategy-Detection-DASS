@@ -21,5 +21,5 @@ If early access is required for research purposes, please contact the correspond
 ### 📌 Citation
 Please cite this work as:
 
-Chen Y, Liu B, Hu M, et al. *Towards Strategic Persuasion: Unveiling Users’ Susceptibility to Persuasive Strategies in Dialogues.* **Knowledge-Based Systems**, 2025: 114999.  
+Chen Y, Liu B, Hu M, et al. *Towards Strategic Persuasion: Unveiling Users’ Susceptibility to Persuasive Strategies in Dialogues[J].* **Knowledge-Based Systems**, 2025: 114999.  
 https://doi.org/10.1016/j.knosys.2025.114999
